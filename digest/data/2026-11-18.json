@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-11-18T22:27:54-05:00",
+  "window_start": "2026-11-11",
+  "window_end": "2026-11-18",
+  "registry_enabled": false,
+  "sources_used": [
+    "The County Press",
+    "City of Lapeer"
+  ],
+  "fetch_log": [
+    "county-press: dropped (outside Lapeer County): AG reviews fatal July 2025 Otisville shooting by Michigan State Police; finds troopers acted in defense of self and others",
+    "county-press: 4 public-safety items in window",
+    "city-of-lapeer: 39 listed, 0 new public-safety items"
+  ],
+  "items": [
+    {
+      "headline": "Garage damaged in Monday fire",
+      "source": "The County Press",
+      "date": "2026-11-18",
+      "date_basis": "published",
+      "link": "https://countypress.com/articles/news/garage-damaged-in-monday-fire/",
+      "town": "North Branch"
+    },
+    {
+      "headline": "LAPEER POLICE DEPARTMENT INCIDENTS",
+      "source": "The County Press",
+      "date": "2026-11-18",
+      "date_basis": "published",
+      "link": "https://countypress.com/articles/news/lapeer-police-department-incidents-369/",
+      "town": "Lapeer"
+    },
+    {
+      "headline": "IMLAY CITY POLICE DEPT. INCIDENTS",
+      "source": "The County Press",
+      "date": "2026-11-18",
+      "date_basis": "published",
+      "link": "https://countypress.com/articles/news/imlay-city-police-dept-incidents-402/",
+      "town": "Imlay City"
+    }
+  ],
+  "held_for_review": []
+}

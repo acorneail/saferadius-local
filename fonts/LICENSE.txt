@@ -1,0 +1,3 @@
+Poppins (copyright Indian Type Foundry, Jonny Pinhorn, and the Google Fonts
+project authors) is licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL

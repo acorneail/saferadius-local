@@ -1,0 +1,5 @@
+[
+ {"email":"example1@example.com","zip_or_town":"North Branch","radius_miles":"1","include_crime":"on","consent":"on"},
+ {"email":"example2@example.com","zip_or_town":"48003","include_crime":"","consent":"on"},
+ {"email":"example3@example.com","zip_or_town":"48444","include_crime":"on","consent":""}
+]
